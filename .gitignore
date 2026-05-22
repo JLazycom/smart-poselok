@@ -1,19 +1,12 @@
 ```
 # Dependencies
-venv/
-.venv/
-__pycache__/
+node_modules/
 
-# Logs and temp files
-*.log
-*.tmp
+# Editors
+.vscode/
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
 ```
